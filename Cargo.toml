@@ -8,7 +8,7 @@ default-members = ["crates/*", "sdk/monban-sdk"]
 version = "0.0.0"
 edition = "2024"
 rust-version = "1.99.1"
-license = "Apache-2.0"
+license = "FSL-1.1-ALv2"
 
 # Pin rule (REPO_LAYOUT §1): caret ranges + security floors here; the golden Cargo.lock targets are
 # enforced by `xtask lock-targets`. Exact `=` pins live only in profiles/cmvp/, except io-uring (PREFLIGHT D-P7.3).

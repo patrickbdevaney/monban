@@ -172,7 +172,10 @@ External contributions are not being accepted yet. Issues about correctness, doc
 
 ## License
 
-Licensed under the [Apache License, Version 2.0](LICENSE). Third-party components keep their own licenses (see
+Licensed under the [Functional Source License, Version 1.1, ALv2 Future License](LICENSE) (FSL-1.1-ALv2). You may
+use, modify and redistribute Monban for any purpose other than offering a competing commercial product or service. Each
+version becomes available under the Apache License 2.0 two years after it is released. Versions published before
+2026-12-27 remain available under the Apache License 2.0. Third-party components keep their own licenses (see
 `Cargo.lock` and `deny.toml`).
 
 ## Notices
