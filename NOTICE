@@ -1,6 +1,8 @@
 Monban
-Copyright 2026 the Monban authors
+Copyright 2026 Patrick Devaney
 
-This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+This product is licensed under the Functional Source License, Version 1.1, ALv2 Future License
+(FSL-1.1-ALv2; see LICENSE). Versions published before 2026-12-27 remain available under the
+Apache License, Version 2.0.
 
 Third-party components keep their own licenses; see Cargo.lock and deny.toml for the dependency set.
